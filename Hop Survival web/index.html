@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hop Survival · 16 jugadores, solo uno gana</title>
+  <meta name="description" content="Hop Survival: juego de supervivencia para 16 jugadores. Salta, esquiva trampas y sé el último en pie. Online con iPhone y Android. 16 players, only one wins.">
+  <meta property="og:title" content="Hop Survival">
+  <meta property="og:description" content="16 jugadores, solo uno gana. ¡Salta, esquiva las trampas y sé el último en pie!">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FF7A1A">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800;900&family=M+PLUS+Rounded+1c:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/estilo.css?v=1">
+</head>
+<body>
+  <a class="saltar-al-contenido" href="#juego">Hop Survival</a>
+
+  <!-- Cabecera -->
+  <header class="cabecera">
+    <div class="cabecera-caja">
+      <a class="marca" href="./">
+        <img src="assets/icono.png" alt="" width="40" height="40">
+        <span>Hop Survival</span>
+      </a>
+      <nav class="menu" aria-label="Menú">
+        <a href="#juego" data-t="nav.juego">El juego</a>
+        <a href="#mundos" data-t="nav.mundos">Mundos</a>
+        <a href="#amigos" data-t="nav.amigos">Con amigos</a>
+        <a href="#soporte" data-t="nav.soporte">Soporte</a>
+      </nav>
+      <div class="idioma">
+        <button class="idioma-boton" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.4-3.6C8.9 5.5 8.4 6.7 8.1 8ZM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.2 5.6c.6-1.1 1.1-2.3 1.4-3.6h3a8 8 0 0 1-4.4 3.6Zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4Z"/></svg>
+          <span class="idioma-actual">ES</span>
+        </button>
+        <ul class="idioma-lista" role="listbox" hidden>
+          <li><button type="button" data-lang="es">Español</button></li>
+          <li><button type="button" data-lang="en">English</button></li>
+          <li><button type="button" data-lang="fr">Français</button></li>
+          <li><button type="button" data-lang="it">Italiano</button></li>
+          <li><button type="button" data-lang="de">Deutsch</button></li>
+          <li><button type="button" data-lang="ja">日本語</button></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada -->
+    <section class="portada" id="juego">
+      <div class="rayos" aria-hidden="true"></div>
+      <div class="resplandor" aria-hidden="true"></div>
+      <canvas class="confeti" aria-hidden="true"></canvas>
+      <span class="flotante f1" aria-hidden="true">⭐</span>
+      <span class="flotante f2" aria-hidden="true">🪙</span>
+      <span class="flotante f3" aria-hidden="true">⭐</span>
+      <span class="flotante f4" aria-hidden="true">✨</span>
+      <span class="flotante f5" aria-hidden="true">🪙</span>
+
+      <div class="portada-caja">
+        <div class="portada-texto">
+          <p class="etiqueta pop" style="--d:.05s" data-t="hero.etiqueta">Juego de supervivencia · 16 jugadores</p>
+          <h1 class="logo" aria-label="Hop Survival">
+            <span class="logo-hop" aria-hidden="true"><b>H</b><b>O</b><b>P</b></span>
+            <span class="logo-survival" aria-hidden="true"><b>S</b><b>U</b><b>R</b><b>V</b><b>I</b><b>V</b><b>A</b><b>L</b></span>
+          </h1>
+          <p class="lema pop" style="--d:.9s" data-t="hero.lema">¡Salta, esquiva las trampas y sé el último en pie!</p>
+          <p class="texto pop" style="--d:1s" data-t="hero.texto">Avanza fila a fila por 11 mundos llenos de peligros mientras la zona roja te persigue. Juega online con tus amigos de iPhone y Android.</p>
+          <div class="tiendas pop" style="--d:1.15s">
+            <a class="tienda" aria-disabled="true">
+              <span class="sello" data-t="tienda.pronto">Próximamente</span>
+              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+              <span class="tienda-texto"><small data-t="tienda.pronto">Próximamente</small><span data-t="tienda.ios">en el App Store</span></span>
+            </a>
+            <a class="tienda" aria-disabled="true">
+              <span class="sello" data-t="tienda.pronto">Próximamente</span>
+              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.6 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#00E676" d="M3.6 1.8 13.6 12l3.2-3.2L5 2c-.5-.3-1-.4-1.4-.2z"/><path fill="#FF3D00" d="M3.6 22.2 13.6 12l3.2 3.2L5 22c-.5.3-1 .4-1.4.2z"/><path fill="#FFC400" d="m16.8 8.8 3.8 2.2c.8.5.8 1.5 0 2l-3.8 2.2-3.2-3.2z"/></svg>
+              <span class="tienda-texto"><small data-t="tienda.pronto">Próximamente</small><span data-t="tienda.android">en Google Play</span></span>
+            </a>
+          </div>
+          <p class="gratis pop" style="--d:1.25s" data-t="hero.gratis">Gratis · iPhone, iPad y Android</p>
+        </div>
+
+        <div class="portada-movil pop" style="--d:.5s">
+          <div class="movil">
+            <span class="isla" aria-hidden="true"></span>
+            <video class="movil-video" src="assets/video/juego.mp4" poster="assets/video/juego.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          </div>
+          <button class="sonido" type="button" aria-pressed="false">
+            <span class="sonido-icono" aria-hidden="true">🔇</span>
+            <span data-t="hero.sonido">Activar sonido</span>
+          </button>
+          <img class="movil-pato" src="assets/personajes/pato.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+
+      <!-- Desfile de personajes saltando -->
+      <div class="desfile" aria-hidden="true">
+        <div class="desfile-pista">
+          <img src="assets/personajes/rana.png" alt="" style="--i:0">
+          <img src="assets/personajes/cerdo.png" alt="" style="--i:1">
+          <img src="assets/personajes/panda.png" alt="" style="--i:2">
+          <img src="assets/personajes/zorro.png" alt="" style="--i:3">
+          <img src="assets/personajes/pato.png" alt="" style="--i:4" class="rey">
+          <img src="assets/personajes/pinguino.png" alt="" style="--i:5">
+          <img src="assets/personajes/unicornio.png" alt="" style="--i:6">
+          <img src="assets/personajes/robot.png" alt="" style="--i:7">
+          <img src="assets/personajes/oso.png" alt="" style="--i:8">
+          <img src="assets/personajes/dragon.png" alt="" style="--i:9">
+        </div>
+        <div class="desfile-suelo"></div>
+      </div>
+    </section>
+
+    <!-- Datos -->
+    <section class="datos">
+      <div class="caja datos-fila">
+        <div class="dato" data-aparece><b class="contador" data-hasta="16">16</b><span data-t="dato.jugadores">jugadores por partida</span></div>
+        <div class="dato" data-aparece style="--d:.1s"><b class="contador" data-hasta="11">11</b><span data-t="dato.mundos">mundos distintos</span></div>
+        <div class="dato" data-aparece style="--d:.2s"><b class="contador" data-hasta="26">26</b><span data-t="dato.personajes">personajes</span></div>
+        <div class="dato" data-aparece style="--d:.3s"><b class="contador" data-hasta="1">1</b><span data-t="dato.ganador">solo un ganador</span></div>
+      </div>
+    </section>
+
+    <!-- Cómo se juega -->
+    <section class="seccion como">
+      <div class="caja">
+        <h2 class="titulo" data-aparece data-t="como.titulo">Así se juega</h2>
+        <p class="subtitulo" data-aparece data-t="como.sub">Se aprende en 5 segundos. Dominarlo es otra historia.</p>
+        <div class="pasos">
+          <article class="paso" data-aparece>
+            <div class="paso-dibujo dibujo-toque" aria-hidden="true">
+              <img src="assets/personajes/pato.png" alt="">
+              <span class="onda"></span><span class="dedo">👆</span>
+            </div>
+            <span class="paso-num">1</span>
+            <h3 data-t="como.1.t">Toca para saltar</h3>
+            <p data-t="como.1.d">Cada toque es un salto hacia delante.</p>
+          </article>
+          <article class="paso" data-aparece style="--d:.12s">
+            <div class="paso-dibujo dibujo-desliza" aria-hidden="true">
+              <img src="assets/personajes/rana.png" alt="">
+              <span class="flecha">⇆</span>
+            </div>
+            <span class="paso-num">2</span>
+            <h3 data-t="como.2.t">Desliza para moverte</h3>
+            <p data-t="como.2.d">Esquiva criaturas y trampas.</p>
+          </article>
+          <article class="paso" data-aparece style="--d:.24s">
+            <div class="paso-dibujo dibujo-ultimo" aria-hidden="true">
+              <span class="corona">👑</span>
+              <img src="assets/personajes/cerdo.png" alt="">
+              <span class="zona"></span>
+            </div>
+            <span class="paso-num">3</span>
+            <h3 data-t="como.3.t">Sé el último en pie</h3>
+            <p data-t="como.3.d">Solo uno gana.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capturas -->
+    <section class="seccion capturas-seccion">
+      <div class="caja">
+        <h2 class="titulo" data-aparece data-t="capturas.titulo">Mira lo que te espera</h2>
+        <p class="subtitulo" data-aparece data-t="capturas.sub">Cada partida es distinta.</p>
+      </div>
+      <div class="capturas">
+        <figure class="captura" data-aparece style="--r:-6deg">
+          <img src="assets/capturas/volcan.jpg" alt="" loading="lazy" width="810" height="1080">
+          <figcaption data-t="cap.volcan">16 jugadores en El Volcán</figcaption>
+        </figure>
+        <figure class="captura" data-aparece style="--r:3deg;--d:.1s">
+          <img src="assets/capturas/bosque.jpg" alt="" loading="lazy" width="810" height="1080">
+          <figcaption data-t="cap.bosque">El Bosque</figcaption>
+        </figure>
+        <figure class="captura" data-aparece style="--r:-3deg;--d:.2s">
+          <img src="assets/capturas/desierto.jpg" alt="" loading="lazy" width="810" height="1080">
+          <figcaption data-t="cap.desierto">¡Vida extra!</figcaption>
+        </figure>
+        <figure class="captura" data-aparece style="--r:6deg;--d:.3s">
+          <img src="assets/capturas/podio.jpg" alt="" loading="lazy" width="810" height="1080">
+          <figcaption data-t="cap.podio">¡Al podio!</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Mundos -->
+    <section class="seccion mundos" id="mundos">
+      <div class="caja">
+        <h2 class="titulo" data-aparece data-t="mundos.titulo">11 mundos llenos de peligros</h2>
+        <p class="subtitulo" data-aparece data-t="mundos.sub">Cada mapa tiene sus propias criaturas, trampas y sorpresas.</p>
+      </div>
+      <div class="cinta" aria-hidden="false">
+        <div class="cinta-fila">
+          <span class="mundo" style="--c1:#FFD54F;--c2:#FF9800">🌵 <b data-t="m.desierto">El Desierto</b></span>
+          <span class="mundo" style="--c1:#81C784;--c2:#2E7D32">🌲 <b data-t="m.bosque">El Bosque</b></span>
+          <span class="mundo" style="--c1:#FFE082;--c2:#8D6E63">🚜 <b data-t="m.granja">La Granja</b></span>
+          <span class="mundo" style="--c1:#B39DDB;--c2:#311B92">🌙 <b data-t="m.luna">La Luna</b></span>
+          <span class="mundo" style="--c1:#FF8A80;--c2:#C62828">🎪 <b data-t="m.circo">El Circo</b></span>
+          <span class="mundo" style="--c1:#A5D6A7;--c2:#1B5E20">🐊 <b data-t="m.selva">La Selva</b></span>
+        </div>
+        <div class="cinta-fila al-reves">
+          <span class="mundo" style="--c1:#B3E5FC;--c2:#0277BD">❄️ <b data-t="m.polo">El Polo Norte</b></span>
+          <span class="mundo" style="--c1:#80DEEA;--c2:#F9A825">🏖️ <b data-t="m.playa">La Playa</b></span>
+          <span class="mundo" style="--c1:#FFAB40;--c2:#4E342E">🌋 <b data-t="m.volcan">El Volcán</b></span>
+          <span class="mundo" style="--c1:#9FA8DA;--c2:#283593">🏰 <b data-t="m.castillo">El Castillo Encantado</b></span>
+          <span class="mundo" style="--c1:#F8BBD0;--c2:#AD1457">🧁 <b data-t="m.pasteleria">La Pastelería</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Poderes -->
+    <section class="seccion poderes">
+      <div class="caja">
+        <h2 class="titulo" data-aparece data-t="poder.titulo">Abre cofres, consigue poderes</h2>
+        <p class="subtitulo" data-aparece data-t="poder.sub">Los cofres saltan por el mapa.</p>
+        <div class="poderes-grid">
+          <article class="poder" data-aparece style="--c:#FFB300">
+            <span class="poder-icono">⚡</span>
+            <h3 data-t="poder.1.t">Supersalto</h3>
+            <p data-t="poder.1.d">Saltas 2 filas de golpe.</p>
+          </article>
+          <article class="poder" data-aparece style="--c:#039BE5;--d:.12s">
+            <span class="poder-icono">🛡️</span>
+            <h3 data-t="poder.2.t">Escudo</h3>
+            <p data-t="poder.2.d">Nada te puede eliminar.</p>
+          </article>
+          <article class="poder" data-aparece style="--c:#E91E63;--d:.24s">
+            <span class="poder-icono">❤️</span>
+            <h3 data-t="poder.3.t">Vida extra</h3>
+            <p data-t="poder.3.d">Si caes, sigues jugando.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Con amigos -->
+    <section class="seccion amigos" id="amigos">
+      <div class="caja amigos-caja">
+        <div class="amigos-texto">
+          <h2 class="titulo" data-aparece data-t="amigos.titulo">Juega con tus amigos</h2>
+          <p class="subtitulo" data-aparece data-t="amigos.sub">iPhone y Android juegan juntos.</p>
+          <div class="codigo" data-aparece aria-hidden="true">
+            <small data-t="amigos.codigo">Código de sala</small>
+            <div class="codigo-letras"><span>Q</span><span>7</span><span>K</span><span>M</span><span>2</span></div>
+            <div class="plataformas"><span> iPhone</span><span>🤖 Android</span></div>
+          </div>
+        </div>
+        <div class="modos">
+          <article class="modo" data-aparece><span class="modo-icono">🌍</span><div><h3 data-t="amigos.1.t">Partida rápida</h3><p data-t="amigos.1.d"></p></div></article>
+          <article class="modo" data-aparece style="--d:.1s"><span class="modo-icono">🔑</span><div><h3 data-t="amigos.2.t">Sala con código</h3><p data-t="amigos.2.d"></p></div></article>
+          <article class="modo" data-aparece style="--d:.2s"><span class="modo-icono">📶</span><div><h3 data-t="amigos.3.t">Sin internet</h3><p data-t="amigos.3.d"></p></div></article>
+          <article class="modo" data-aparece style="--d:.3s"><span class="modo-icono">🏃</span><div><h3 data-t="amigos.4.t">Modo solo</h3><p data-t="amigos.4.d"></p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personajes -->
+    <section class="seccion personajes">
+      <div class="caja">
+        <h2 class="titulo" data-aparece data-t="pj.titulo">26 personajes que desbloquear</h2>
+        <p class="subtitulo" data-aparece data-t="pj.sub">Desbloquea personajes con tus puntos.</p>
+        <div class="pj-grid">
+          <figure class="pj" data-aparece style="--i:0"><img src="assets/personajes/pato.png" alt="" loading="lazy"><figcaption data-t="pj.pato">Pato</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:1"><img src="assets/personajes/rana.png" alt="" loading="lazy"><figcaption data-t="pj.rana">Rana</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:2"><img src="assets/personajes/cerdo.png" alt="" loading="lazy"><figcaption data-t="pj.cerdo">Cerdo</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:3"><img src="assets/personajes/zorro.png" alt="" loading="lazy"><figcaption data-t="pj.zorro">Zorro</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:4"><img src="assets/personajes/panda.png" alt="" loading="lazy"><figcaption data-t="pj.panda">Panda</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:5"><img src="assets/personajes/pinguino.png" alt="" loading="lazy"><figcaption data-t="pj.pinguino">Pingüino</figcaption></figure>
+          <figure class="pj" data-aparece style="--i:6"><img src="assets/personajes/oso.png" alt="" loading="lazy"><figcaption data-t="pj.oso">Oso</figcaption></figure>
+          <figure class="pj especial" data-aparece style="--i:7"><img src="assets/personajes/robot.png" alt="" loading="lazy"><figcaption data-t="pj.robot">Robot</figcaption></figure>
+          <figure class="pj legendario" data-aparece style="--i:8"><img src="assets/personajes/unicornio.png" alt="" loading="lazy"><figcaption data-t="pj.unicornio">Unicornio</figcaption></figure>
+          <figure class="pj legendario" data-aparece style="--i:9"><img src="assets/personajes/dragon.png" alt="" loading="lazy"><figcaption data-t="pj.dragon">Dragón</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ranking -->
+    <section class="seccion ranking">
+      <div class="caja ranking-caja">
+        <div class="ranking-texto">
+          <h2 class="titulo" data-aparece data-t="rank.titulo">Ranking mundial</h2>
+          <p class="subtitulo" data-aparece data-t="rank.sub">iPhone y Android en el mismo ranking.</p>
+          <ul class="ranking-lista-texto">
+            <li data-aparece>🏆 <span data-t="rank.1"></span></li>
+            <li data-aparece style="--d:.1s">🎯 <span data-t="rank.2"></span></li>
+            <li data-aparece style="--d:.2s">🎮 <span data-t="rank.3"></span></li>
+          </ul>
+        </div>
+        <div class="tabla" data-aparece aria-hidden="true">
+          <div class="tabla-cabecera">🏆 <span data-t="rank.titulo">Ranking mundial</span></div>
+          <div class="tabla-pestanas"><span class="activa" data-t="rank.puntos">Puntos</span></div>
+          <ol class="filas">
+            <li style="--i:0"><span class="medalla">🥇</span><img src="assets/personajes/dragon.png" alt=""><b>Pancho</b><em>Android</em><strong data-n="412">412</strong></li>
+            <li style="--i:1"><span class="medalla">🥈</span><img src="assets/personajes/unicornio.png" alt=""><b>Luna</b><em>iPhone</em><strong data-n="388">388</strong></li>
+            <li style="--i:2"><span class="medalla">🥉</span><img src="assets/personajes/zorro.png" alt=""><b>Kiko</b><em>iPhone</em><strong data-n="351">351</strong></li>
+            <li style="--i:3"><span class="medalla">4</span><img src="assets/personajes/panda.png" alt=""><b>Mimi</b><em>Android</em><strong data-n="297">297</strong></li>
+            <li style="--i:4" class="yo"><span class="medalla">5</span><img src="assets/personajes/pato.png" alt=""><b>Titan87 <i data-t="rank.tu">tú</i></b><em>iPhone</em><strong data-n="263">263</strong></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamada final -->
+    <section class="final">
+      <div class="rayos" aria-hidden="true"></div>
+      <canvas class="confeti" aria-hidden="true"></canvas>
+      <div class="caja final-caja" data-aparece>
+        <img class="final-icono" src="assets/icono-grande.jpg" alt="Hop Survival" width="160" height="160">
+        <h2 class="final-titulo" data-t="cta.titulo">¿Serás el último en pie?</h2>
+        <p data-t="cta.texto">Hop Survival llega muy pronto al App Store y a Google Play.</p>
+        <div class="tiendas centradas">
+          <a class="tienda" aria-disabled="true">
+            <span class="sello" data-t="tienda.pronto">Próximamente</span>
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+            <span class="tienda-texto"><small data-t="tienda.pronto">Próximamente</small><span data-t="tienda.ios">en el App Store</span></span>
+          </a>
+          <a class="tienda" aria-disabled="true">
+            <span class="sello" data-t="tienda.pronto">Próximamente</span>
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#00A0FF" d="M3.6 1.8 13.6 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#00E676" d="M3.6 1.8 13.6 12l3.2-3.2L5 2c-.5-.3-1-.4-1.4-.2z"/><path fill="#FF3D00" d="M3.6 22.2 13.6 12l3.2 3.2L5 22c-.5.3-1 .4-1.4.2z"/><path fill="#FFC400" d="m16.8 8.8 3.8 2.2c.8.5.8 1.5 0 2l-3.8 2.2-3.2-3.2z"/></svg>
+            <span class="tienda-texto"><small data-t="tienda.pronto">Próximamente</small><span data-t="tienda.android">en Google Play</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soporte -->
+    <section class="seccion soporte" id="soporte">
+      <div class="caja estrecha">
+        <h2 class="titulo" data-aparece data-t="sop.titulo">Soporte</h2>
+        <p class="subtitulo" data-aparece data-t="sop.sub">Aquí tienes las preguntas más frecuentes.</p>
+        <div class="faq">
+          <details data-aparece><summary data-t="faq.1.p"></summary><p data-t="faq.1.r"></p></details>
+          <details data-aparece><summary data-t="faq.2.p"></summary><p data-t="faq.2.r"></p></details>
+          <details data-aparece><summary data-t="faq.3.p"></summary><p data-t="faq.3.r"></p></details>
+          <details data-aparece><summary data-t="faq.4.p"></summary><p data-t="faq.4.r"></p></details>
+          <details data-aparece><summary data-t="faq.5.p"></summary><p data-t="faq.5.r"></p></details>
+          <details data-aparece><summary data-t="faq.6.p"></summary><p data-t="faq.6.r"></p></details>
+          <details data-aparece><summary data-t="faq.7.p"></summary><p data-t="faq.7.r"></p></details>
+          <details data-aparece><summary data-t="faq.8.p"></summary><p data-t="faq.8.r"></p></details>
+          <details data-aparece><summary data-t="faq.9.p"></summary><p data-t="faq.9.r"></p></details>
+        </div>
+
+        <div class="contacto" data-aparece id="contacto">
+          <img src="assets/personajes/pato.png" alt="" aria-hidden="true" class="contacto-pato">
+          <h3 data-t="contacto.titulo">¿Necesitas ayuda?</h3>
+          <p data-t="contacto.texto">Escríbenos y te responderemos lo antes posible.</p>
+          <a class="boton-juego" href="mailto:titanestudiosorg@gmail.com?subject=Hop%20Survival">
+            ✉️ <span data-t="contacto.boton">Escribir un correo</span>
+          </a>
+          <p class="correo">titanestudiosorg@gmail.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="caja pie-caja">
+      <div class="pie-marca"><img src="assets/icono.png" alt="" width="36" height="36"><span>Hop Survival</span></div>
+      <nav class="pie-enlaces">
+        <a href="#soporte" data-t="nav.soporte">Soporte</a>
+        <a href="privacidad.html" data-t="nav.privacidad">Privacidad</a>
+        <a href="mailto:titanestudiosorg@gmail.com">titanestudiosorg@gmail.com</a>
+      </nav>
+      <p class="pie-legal">© 2026 Titan Estudios. <span data-t="pie.derechos">Todos los derechos reservados.</span> · <span data-t="pie.hecho">Hecho con mucho cariño por Titan Estudios</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/textos.js?v=1"></script>
+  <script src="assets/app.js?v=1"></script>
+</body>
+</html>
